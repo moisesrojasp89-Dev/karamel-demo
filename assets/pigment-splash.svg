@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" preserveAspectRatio="xMidYMid slice">
+  <!-- Lavado suave de fondo en ángulo opuesto -->
+  <path d="M-60 70C140 160 280 80 390 210C470 305 340 430 180 465C55 492 -40 430 -80 340Z" fill="#000" fill-opacity="0.22"/>
+  <path d="M980 -40C1140 40 1290 150 1370 310C1450 470 1490 710 1360 880C1250 1020 1030 980 960 830C890 680 1070 530 1020 330C975 155 860 40 980 -40Z" fill="#000" fill-opacity="0.24"/>
+
+  <!-- Trazos caligráficos principales barriendo desde arriba a la derecha -->
+  <path d="M1070 -20C1210 110 1255 245 1135 375C1025 495 865 565 925 695C965 782 1105 845 1210 925C1065 895 920 820 880 715C835 595 975 495 1095 365C1205 245 1175 115 1045 -15Z" fill="#000" fill-opacity="0.72"/>
+  <path d="M1115 -10C1265 135 1295 270 1160 405C1055 510 950 570 985 675C1010 750 1120 810 1235 895C1145 815 1035 745 1015 670C990 575 1085 505 1185 400C1315 265 1280 130 1135 -10Z" fill="#000" fill-opacity="0.48"/>
+  <path d="M1010 10C1125 140 1110 265 985 375C885 462 790 545 845 660C805 550 895 460 995 372C1118 263 1138 140 1028 10Z" fill="#000" fill-opacity="0.35"/>
+
+  <!-- Mancha orgánica de pigmento inferior derecha -->
+  <path d="M1045 640C1095 595 1175 612 1215 665C1242 700 1230 740 1265 768C1315 808 1395 820 1425 895C1445 945 1370 985 1295 965C1235 948 1190 898 1135 878C1078 856 1012 872 978 825C948 782 995 685 1045 640Z" fill="#000" fill-opacity="0.88"/>
+  <path d="M975 670C1030 632 1082 652 1085 698C1088 738 1038 758 1015 795C988 838 942 825 930 785C918 745 940 694 975 670Z" fill="#000" fill-opacity="0.62"/>
+  <path d="M1195 565C1245 555 1282 595 1270 638C1258 678 1205 688 1175 655C1148 625 1152 574 1195 565Z" fill="#000" fill-opacity="0.54"/>
+
+  <!-- Lazos y gotas orgánicas finas -->
+  <path d="M930 520C985 480 1055 510 1068 565C1080 615 1032 652 985 638C938 624 920 568 955 538C975 520 1015 528 1025 556C1015 538 982 534 965 548C936 572 950 616 988 626C1025 636 1064 606 1054 565C1044 520 982 492 930 520Z" fill="#000" fill-opacity="0.52"/>
+  <path d="M1180 485C1245 452 1320 482 1352 548C1382 608 1355 680 1300 715C1345 675 1368 608 1340 552C1310 492 1242 465 1180 485Z" fill="#000" fill-opacity="0.45"/>
+
+  <!-- Salpicaduras y microgotas -->
+  <circle cx="885" cy="742" r="11" fill="#000" fill-opacity="0.72"/>
+  <circle cx="848" cy="718" r="5" fill="#000" fill-opacity="0.62"/>
+  <circle cx="912" cy="778" r="6" fill="#000" fill-opacity="0.58"/>
+  <circle cx="948" cy="842" r="14" fill="#000" fill-opacity="0.66"/>
+  <circle cx="820" cy="605" r="4" fill="#000" fill-opacity="0.5"/>
+  <circle cx="1315" cy="462" r="7" fill="#000" fill-opacity="0.6"/>
+  <circle cx="1365" cy="512" r="4.5" fill="#000" fill-opacity="0.55"/>
+  <circle cx="1120" cy="422" r="5" fill="#000" fill-opacity="0.52"/>
+  <circle cx="188" cy="245" r="9" fill="#000" fill-opacity="0.34"/>
+  <circle cx="148" cy="285" r="4.5" fill="#000" fill-opacity="0.28"/>
+  <circle cx="242" cy="795" r="12" fill="#000" fill-opacity="0.28"/>
+  <path d="M62 765C135 710 225 730 278 795C315 840 302 905 248 935C185 970 95 942 52 885C18 840 16 798 62 765Z" fill="#000" fill-opacity="0.26"/>
+</svg>
